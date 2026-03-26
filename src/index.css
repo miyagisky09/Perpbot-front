@@ -1,0 +1,194 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @font-face {
+    font-family: "Grotesk";
+    src: url("/fonts/CabinetGrotesk-Variable.ttf");
+  }
+  @font-face {
+    font-family: "SF-Pro";
+    src: url("/fonts/SF-Pro.ttf");
+  }
+  @font-face {
+    font-family: "Inter";
+    src: url("/fonts/Inter.ttf");
+  }
+  @font-face {
+    font-family: "Outfit";
+    src: url("/fonts/Outfit.ttf");
+  }
+  @font-face {
+    font-family: "Poppins";
+    src: url("/fonts/Poppins.ttf");
+  }
+  .clip-diagonal {
+    clip-path: polygon(0 0, 0 100%, 100% 1%);
+  }
+  /* .hideScroll::-webkit-scrollbar {
+        width: 5px;
+        height: 10px;
+        background-color: inherit;
+     }
+     .hideScroll::-webkit-scrollbar-thumb {
+        background-color: lightgray;
+        
+     } */
+}
+
+body {
+  background-color: #111315;
+  max-width: 1440px;
+  margin: 0 auto;
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.circular_progress {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.2);
+  z-index: 1000;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  left: 0;
+  top: 0;
+}
+
+.badge {
+  border-radius: 5px;
+  width: 88px;
+  height: 24px;
+  color: #fcfcfc;
+  font-weight: bold;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge-pending {
+  background: rgba(252, 222, 177, 0.4);
+}
+
+.badge-completed {
+  background: rgba(177, 252, 184, 0.4);
+}
+
+.badge-cancel {
+  background: rgba(252, 177, 177, 0.5);
+}
+
+.text-minus {
+  color: #c27575;
+  font-size: 16px;
+  font-weight: medium;
+}
+
+.text-directBonus {
+  color: #428c5d;
+  font-size: 16px;
+  font-weight: medium;
+}
+
+.text-teamBonus {
+  color: #89b0c1;
+  font-size: 16px;
+  font-weight: medium;
+}
+
+::-webkit-scrollbar {
+  background: transparent; /* Makes the scrollbar track transparent */
+  width: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #353945; /* Makes the scrollbar track transparent */
+  border-radius: 10px;
+}
+
+.bg-Bronze {
+  background-image: linear-gradient(to right, #4a2d1c, #3e2212);
+}
+.bg-Silver {
+  background-image: linear-gradient(to right, #23363f, #1f3f4e);
+}
+.bg-Gold {
+  background-image: linear-gradient(to right, #382b0e, #32230e);
+}
+.bg-Platinum {
+  background-image: linear-gradient(to right, #20394d, #213443);
+}
+.bg-Black {
+  background-image: linear-gradient(to right, #2e2751, #2a2447);
+}
+.bg-Diamond {
+  background-image: linear-gradient(to right, #432947, #3c1c41);
+}
+
+.text-Bronze {
+  color: #EDB697;
+}
+.text-Silver {
+  color: #b1e5fc;
+}
+.text-Gold {
+  color: #ffd373;
+}
+.text-Platinum {
+  color: #73c0ff;
+}
+.text-Black {
+  color: #856fe6;
+}
+.text-Diamond {
+  color: #f4a4ff;
+}
+
+.border-Bronze {
+  border-color: #7E6151;
+}
+.border-Silver {
+  border-color: #B1E5FC80;
+}
+.border-Gold {
+  border-color: #FFD37380;
+}
+.border-Platinum {
+  border-color: #73C0FF80;
+}
+.border-Black {
+  border-color: #856FE680;
+}
+.border-Diamond {
+  border-color: #F4A4FF80;
+}
+
+.badge-Bronze {
+  background-color: #613c26;
+}
+.badge-Silver {
+  background-color: #B1E5FC33;
+}
+.badge-Gold {
+  background-color: #FFD37333;
+}
+.badge-Platinum {
+  background-color: #73C0FF33;
+}
+.badge-Black {
+  background-color: #856FE633;
+}
+.badge-Diamond {
+  background-color: #F4A4FF33;
+}
